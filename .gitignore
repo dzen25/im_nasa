@@ -1,0 +1,33 @@
+# NASA Roman — локальные коллекции
+/Carina/
+/LMC/
+/FornaxA/
+/Abell3128/
+/MilkyWay/
+/Orion/
+
+# Результаты для произвольных имён и манифестов
+*_full_tiles/
+*_full.png
+*_wallpaper_*.png
+*.part
+*.bak
+.source
+tmp*/full.png
+tmp*/screen.png
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+
+# macOS и редакторы
+.DS_Store
+._*
+.vscode/
+.idea/
